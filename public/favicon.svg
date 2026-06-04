@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+  </defs>
+  <!-- Background circle (indigo gradient) -->
+  <circle cx="256" cy="256" r="230" fill="url(#grad)" />
+  
+  <!-- Modern bold swap/convert arrows -->
+  <!-- Top Arrow: Left to Right -->
+  <path d="M150,210 L330,210" fill="none" stroke="#ffffff" stroke-width="38" stroke-linecap="round"/>
+  <path d="M290,170 L330,210 L290,250" fill="none" stroke="#ffffff" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Bottom Arrow: Right to Left -->
+  <path d="M362,302 L182,302" fill="none" stroke="#ffffff" stroke-width="38" stroke-linecap="round"/>
+  <path d="M222,262 L182,302 L222,342" fill="none" stroke="#ffffff" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
